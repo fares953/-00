@@ -1,0 +1,26 @@
+{
+  "name": "yawmiyat-app",
+  "version": "3.0.0",
+  "description": "Yawmiyat and workers",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.yawmiyat.app",
+    "productName": "Yawmiyat",
+    "win": {
+      "target": "portable"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html"
+    ]
+  }
+}
