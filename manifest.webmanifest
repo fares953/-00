@@ -1,6 +1,7 @@
 {
   "name": "يوميات المحلات",
   "short_name": "اليوميات",
+  "description": "تطبيق يوميات المحلات لتسجيل ومتابعة الحسابات اليومية بسهولة.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,7 +10,17 @@
   "background_color": "#0E5E5B",
   "theme_color": "#0E5E5B",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "aljabri-logo-modern-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "aljabri-logo-modern-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
